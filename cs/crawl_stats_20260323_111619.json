@@ -1,0 +1,10 @@
+{
+  "export_time": "2026-03-23 11:16:19",
+  "statistics": {
+    "total_pages": 15,
+    "successful": 14,
+    "failed": 1,
+    "total_links_found": 285,
+    "unique_urls_crawled": 15
+  }
+}
