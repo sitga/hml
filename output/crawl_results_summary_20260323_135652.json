@@ -1,0 +1,11 @@
+{
+  "total_pages": 15,
+  "successful": 14,
+  "failed": 1,
+  "skipped": 0,
+  "start_time": "2026-03-23 13:56:36",
+  "end_time": "2026-03-23 13:56:52",
+  "start_url": "https://www.gov.cn/yaowen/liebiao/202412/content_6991300.htm",
+  "max_depth": 1,
+  "output_file": "output\\crawl_results_20260323_135652.json"
+}
